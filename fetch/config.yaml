@@ -1,0 +1,20 @@
+name: Fetch
+version: "0.2.0"
+slug: fetch
+description: Save it now, find it later.
+image: ghcr.io/bregodd/fetch-homeassistant
+arch: [aarch64]
+init: true
+startup: application
+# On the host network but only listening on 127.0.0.1, so it can't be reached from the home network.
+host_network: true
+# Stopped for the moment of the backup, so the database is copied in one piece.
+backup: cold
+backup_exclude:
+  - models/*
+options:
+  model_file: ""
+  allowed_hosts: ""
+schema:
+  model_file: str?
+  allowed_hosts: str?

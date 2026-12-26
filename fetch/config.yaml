@@ -1,5 +1,5 @@
 name: Fetch
-version: "0.6.0"
+version: "0.7.0"
 slug: fetch
 description: Save it now, find it later.
 image: ghcr.io/bregodd/fetch-homeassistant

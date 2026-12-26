@@ -1,5 +1,5 @@
 name: Fetch
-version: "0.4.1"
+version: "0.5.0"
 slug: fetch
 description: Save it now, find it later.
 image: ghcr.io/bregodd/fetch-homeassistant
@@ -16,7 +16,9 @@ options:
   model_file: ""
   allowed_hosts: ""
   claude_key: ""
+  tagger_key_sha256: ""
 schema:
   model_file: str?
   allowed_hosts: str?
   claude_key: password?
+  tagger_key_sha256: str?
